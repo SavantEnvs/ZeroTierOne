@@ -1,0 +1,10 @@
+# BuildKit reads this file instead of the root .dockerignore when building with -f mayhem/Dockerfile.
+# Upstream's .dockerignore drops .git/, but the commit image must carry the full history (SPEC §6.2
+# item 2), so this keeps .git and only drops local build output.
+workspace/
+.deps/
+.deps-build/
+build/
+build-*/
+out/
+mayhem/build/

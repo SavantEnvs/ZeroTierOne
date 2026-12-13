@@ -1,0 +1,12 @@
+project: savantenvs/ZeroTierOne
+target: zt_world
+
+cmds:
+  - cmd: /mayhem/zt_world
+    libfuzzer: true
+    timeout: 5
+    max_length: 65536
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zt_world/testsuite
